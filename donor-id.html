@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donor ID | Relief Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="donor-id.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Include Sidebar from main page -->
+        <aside class="sidebar" id="sidebar"></aside>
+        
+        <main class="main-content">
+            <section id="donor-id" class="section active">
+                <div class="section-header">
+                    <h1>Donor Identity</h1>
+                    <p style="color: var(--text-secondary)">Your official digital ID for relief participation.</p>
+                </div>
+
+                <div id="id-card-capture" class="id-card-container">
+                    <div class="id-card-display">
+                        <div class="card-header">
+                            <div class="card-logo">
+                                <div class="card-logo-icon">
+                                    <svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\">
+                                        <!-- Outer circle -->
+                                        <circle cx=\"50\" cy=\"50\" r=\"48\" fill=\"none\" stroke=\"#D4AF37\" stroke-width=\"2\" opacity=\"0.6\"/>
+                                        <!-- Inner design - stylized help hand -->
+                                        <g transform=\"translate(50, 50)\">
+                                            <!-- Heart inside hand gesture -->
+                                            <path d=\"M -8,0 Q -8,-8 -4,-12 Q 0,-8 4,-12 Q 8,-8 8,0 L 0,8 Z\" fill=\"#D4AF37\" opacity=\"0.8\"/>
+                                            <!-- Pink accent -->
+                                            <circle cx=\"0\" cy=\"-4\" r=\"3\" fill=\"#FF6B9D\"/>
+                                        </g>
+                                    </svg>
+                                </div>
+                                <span class=\"card-logo-text\">Relief</span>
+                            </div>
+                            <div id="qrcode" class="qr-placeholder"></div>
+                        </div>
+
+                        <div class="id-details">
+                            <h2>Meherunnesa Setu</h2>
+                            <p>ID: #RN-88291-MS</p>
+                        </div>
+
+                        <div class="id-stats">
+                            <div class="stat-item">
+                                <span>Donor Since</span>
+                                <b>January 2024</b>
+                            </div>
+                            <div class="stat-item">
+                                <span>Rank</span>
+                                <b style="color: var(--accent-gold)">Gold Tier</b>
+                            </div>
+                            <div class="stat-item">
+                                <span>Impact Score</span>
+                                <b>8.4 / 10</b>
+                            </div>
+                            <div class="stat-item">
+                                <span>Status</span>
+                                <b style="color: var(--success)">Verified</b>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="id-actions">
+                    <button class="btn-primary">
+                        <i class="ph ph-download-simple"></i> Download ID Card (PDF)
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="ph ph-copy"></i> Copy Donor ID
+                    </button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
