@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Support | Relief Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin-support.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Include Sidebar from main page -->
+        <aside class="sidebar" id="sidebar"></aside>
+        
+        <main class="main-content">
+            <section id="admin-support" class="section active">
+                <div class="section-header">
+                    <h1>Admin Support</h1>
+                    <p style="color: var(--text-secondary)">Direct channel to the management team.</p>
+                </div>
+
+                <div class="glass-card chat-container" id="chat-window">
+                    <div class="chat-header">
+                        <div class="chat-status">
+                            <div class="online-dot"></div>
+                            <span>Admin Online (Arif)</span>
+                        </div>
+                    </div>
+
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message message-admin">
+                            <div class="message-content">
+                                <p>Hello Meherunnesa! How can we help you with your donations today?</p>
+                                <span class="message-time">2:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="typing-indicator" class="chat-status" style="display: none; padding-top: 0;">
+                        <span class="typing-indicator">Admin is typing...</span>
+                    </div>
+
+                    <div class="chat-input-area">
+                        <input type="text" class="input-field" id="chat-input" placeholder="Type a message...">
+                        <button class="btn-primary chat-send-btn">
+                            <i class="ph ph-paper-plane-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="faq-section glass-card">
+                    <h3>Frequently Asked Questions</h3>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>How do I track my donation?</span>
+                                <i class="ph ph-caret-right"></i>
+                            </div>
+                            <div class="faq-answer">
+                                You can track your donations in the Tracking section. Each donation gets a unique batch number for real-time tracking.
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>What payment methods are accepted?</span>
+                                <i class="ph ph-caret-right"></i>
+                            </div>
+                            <div class="faq-answer">
+                                We accept all major credit cards, debit cards, mobile wallets, and bank transfers for your convenience.
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span>Can I get a tax receipt?</span>
+                                <i class="ph ph-caret-right"></i>
+                            </div>
+                            <div class="faq-answer">
+                                Yes! Tax receipts are automatically generated for all donations and can be downloaded from your dashboard.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
