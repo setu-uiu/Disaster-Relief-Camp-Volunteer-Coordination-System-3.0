@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donations | Relief Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="donations.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Include Sidebar from main page -->
+        <aside class="sidebar" id="sidebar"></aside>
+        
+        <main class="main-content">
+            <section id="donations" class="section active">
+                <div class="section-header">
+                    <h1>Donation Management</h1>
+                    <p style="color: var(--text-secondary)">Manage your financial and material contributions.</p>
+                </div>
+
+                <div class="donations-layout">
+                    <!-- Make a Donation Card -->
+                    <div class="glass-card donation-form-card">
+                        <h3 style="margin-bottom: 1.5rem;">Make a Donation</h3>
+                        
+                        <div class="toggle-container">
+                            <button class="toggle-btn active" id="toggle-money">Money</button>
+                            <button class="toggle-btn" id="toggle-supplies">Supplies</button>
+                        </div>
+
+                        <div id="money-fields">
+                            <div class="preset-amounts">
+                                <button class="amount-btn">$10</button>
+                                <button class="amount-btn active">$50</button>
+                                <button class="amount-btn">$100</button>
+                                <button class="amount-btn">$500</button>
+                            </div>
+                            <div class="form-group">
+                                <label>Custom Amount ($)</label>
+                                <input type="number" class="input-field" placeholder="Enter amount">
+                            </div>
+                        </div>
+
+                        <div id="supplies-fields" style="display: none;">
+                            <div class="form-group">
+                                <label>Item Type</label>
+                                <select class="input-field">
+                                    <option value="Food">Food Packets</option>
+                                    <option value="Water">Clean Water (Litres)</option>
+                                    <option value="Medicine">First Aid Kits</option>
+                                    <option value="Clothes">Winter Clothing</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Quantity</label>
+                                <input type="number" class="input-field" placeholder="Enter quantity">
+                            </div>
+                        </div>
+
+                        <button class="btn-primary donate-btn">
+                            Donate Now <i class="ph ph-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Donation History -->
+                    <div class="glass-card donation-history-card">
+                        <h3 style="margin-bottom: 1.5rem;">Recent Donations</h3>
+                        <div class="history-table-wrapper">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Type</th>
+                                        <th>Amount</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>May 05, 2026</td>
+                                        <td>Money</td>
+                                        <td>$250.00</td>
+                                        <td><span class="badge badge-delivered">Delivered</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>May 01, 2026</td>
+                                        <td>Supplies</td>
+                                        <td>5x Kits</td>
+                                        <td><span class="badge badge-transit">In Transit</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Apr 28, 2026</td>
+                                        <td>Money</td>
+                                        <td>$100.00</td>
+                                        <td><span class="badge badge-pending">Pending</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Apr 25, 2026</td>
+                                        <td>Supplies</td>
+                                        <td>10x Items</td>
+                                        <td><span class="badge badge-delivered">Delivered</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
