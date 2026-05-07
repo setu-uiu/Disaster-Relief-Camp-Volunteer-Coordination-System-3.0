@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Relief Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Include Sidebar from main page -->
+        <aside class="sidebar" id="sidebar"></aside>
+        
+        <main class="main-content">
+            <section id="dashboard" class="section active">
+                <div class="section-header">
+                    <h1>Welcome back, Meherunnesa</h1>
+                    <p style="color: var(--text-secondary)">Here's what's happening with your contributions.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="glass-card">
+                        <i class="ph ph-currency-dollar stat-icon"></i>
+                        <h3 class="stat-value">$1,250</h3>
+                        <p class="stat-label">Total Donated</p>
+                    </div>
+                    <div class="glass-card">
+                        <i class="ph ph-package stat-icon"></i>
+                        <h3 class="stat-value">12 Items</h3>
+                        <p class="stat-label">Supplies Sent</p>
+                    </div>
+                    <div class="glass-card">
+                        <i class="ph ph-users stat-icon"></i>
+                        <h3 class="stat-value">450</h3>
+                        <p class="stat-label">Lives Impacted</p>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="margin-bottom: 1.5rem;">Quick Actions</h3>
+                    <div class="quick-actions">
+                        <button class="btn-primary">New Donation</button>
+                        <button class="btn-secondary">Track Shipments</button>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="margin-bottom: 1.5rem;">Recent Activity</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon"><i class="ph ph-heart-fill"></i></div>
+                            <div class="activity-content">
+                                <p class="activity-title">Donation Received</p>
+                                <p class="activity-time">May 5, 2026 at 2:30 PM</p>
+                            </div>
+                            <span class="activity-amount">+$250</span>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon"><i class="ph ph-package"></i></div>
+                            <div class="activity-content">
+                                <p class="activity-title">Supplies Sent</p>
+                                <p class="activity-time">May 3, 2026 at 10:15 AM</p>
+                            </div>
+                            <span class="activity-amount">5 Items</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
