@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking | Relief Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tracking.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Include Sidebar from main page -->
+        <aside class="sidebar" id="sidebar"></aside>
+        
+        <main class="main-content">
+            <section id="tracking" class="section active">
+                <div class="section-header">
+                    <h1>Real-time Tracking</h1>
+                    <p style="color: var(--text-secondary)">Monitor the journey of your donated supplies.</p>
+                </div>
+
+                <div class="tracking-cards">
+                    <!-- Tracking Card 1 -->
+                    <div class="glass-card tracking-card">
+                        <div class="card-title-section">
+                            <div>
+                                <h3>Medical Kits - Batch #4920</h3>
+                                <p class="tracking-destination">
+                                    <i class="ph ph-map-pin"></i> Destination: Flood Relief – Sylhet
+                                </p>
+                            </div>
+                            <span class="badge badge-transit">In Transit</span>
+                        </div>
+
+                        <div class="tracking-steps">
+                            <div class="progress-container">
+                                <div class="progress-line">
+                                    <div class="progress-fill" style="width: 50%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="steps-container">
+                                <div class="step completed">
+                                    <div class="step-icon"><i class="ph ph-package"></i></div>
+                                    <span>Collected</span>
+                                </div>
+                                <div class="step active">
+                                    <div class="step-icon"><i class="ph ph-truck"></i></div>
+                                    <span>Dispatched</span>
+                                </div>
+                                <div class="step">
+                                    <div class="step-icon"><i class="ph ph-check-circle"></i></div>
+                                    <span>Delivered</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tracking Card 2 -->
+                    <div class="glass-card tracking-card">
+                        <div class="card-title-section">
+                            <div>
+                                <h3>Emergency Food - Batch #4811</h3>
+                                <p class="tracking-destination">
+                                    <i class="ph ph-map-pin"></i> Destination: Camp Alpha – Noakhali
+                                </p>
+                            </div>
+                            <span class="badge badge-delivered">Delivered</span>
+                        </div>
+
+                        <div class="tracking-steps">
+                            <div class="progress-container">
+                                <div class="progress-line">
+                                    <div class="progress-fill" style="width: 100%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="steps-container">
+                                <div class="step completed">
+                                    <div class="step-icon"><i class="ph ph-package"></i></div>
+                                    <span>Collected</span>
+                                </div>
+                                <div class="step completed">
+                                    <div class="step-icon"><i class="ph ph-truck"></i></div>
+                                    <span>Dispatched</span>
+                                </div>
+                                <div class="step completed">
+                                    <div class="step-icon"><i class="ph ph-check-circle"></i></div>
+                                    <span>Delivered</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
